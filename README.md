@@ -100,6 +100,23 @@ streamlit run app.py
 - **Products:** Search, explore, and filter products.
 - **Price History:** View historical prices and price change indicators.
 
+## 🖥️ Dashboard Preview
+
+### 1. Overview Dashboard
+
+![PricePulse Overview](screenshots/overview.png)
+
+![PricePulse Overview - More Analytics](screenshots/overview-bottom.png)
+
+### 2. Product Explorer
+
+![PricePulse Products](screenshots/products.png)
+
+### 3. Price History
+
+![PricePulse Price History](screenshots/price-history.png)
+![PricePulse Price History - More Analytics](screenshots/price-history-1.png)
+
 ## 🌐 Data Source
 
 This project uses [Books to Scrape](https://books.toscrape.com/), a demo website created for web scraping practice and learning purposes.
