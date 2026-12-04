@@ -115,6 +115,7 @@ streamlit run app.py
 ### 3. Price History
 
 ![PricePulse Price History](screenshots/price-history.png)
+
 ![PricePulse Price History - More Analytics](screenshots/price-history-1.png)
 
 ## 🌐 Data Source
